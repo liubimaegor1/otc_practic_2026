@@ -10,7 +10,7 @@ def get_system_info():
     system_info = {
         "student_name": "Любима Егор",
         "academic_group": "ИВТИИбд-11",
-        "github_link": "https://github.com/DemonMixIO"
+        "github_link": "https://github.com/liubimaegor1"
     }
     return system_info
 
